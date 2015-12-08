@@ -1,7 +1,7 @@
 Hola yo tenia problemas con Django=1.8.6
 con algunas librerias que se hallan "deprecated"
 
-Edite el acrchivo registry.py
+Edite el archivo registry.py
 
 `# from django.contrib.contenttypes.generic import GenericRelation`
 
