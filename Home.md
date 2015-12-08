@@ -19,4 +19,4 @@ Edite el acrchivo registry.py
 
 `apps = apps.get_app_configs()`
 
-Por sus equivalentes en esta nueva version de Django, me gustaria compartir puesto que django-dia me fue de gran utilidad :dancer: 
+Por sus equivalentes en esta nueva version de Django, me gustaria compartir puesto que django-dia me fue de gran utilidad :)
